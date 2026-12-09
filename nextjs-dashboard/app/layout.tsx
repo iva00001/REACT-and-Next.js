@@ -1,4 +1,3 @@
-// @ts-expect-error CSS is processed by Next.js at build time.
 import '@/app/ui/global.css';
 import { inter } from '@/app/ui/fonts';
  
